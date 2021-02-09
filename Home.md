@@ -1,11 +1,11 @@
 # Restdishes Management
 
-##Índice
+## Índice
 
 - [Preámbulo](#preámbulo)
 - [Descripción](#resumen-del-proyecto)
 - [Consideraciones Generales](#consideraciones-generales)
-
+- [Definición del producto](#definición-del-producto)
 
 ---
 
@@ -32,7 +32,13 @@ En el proyecto gestionaras platos y mesas del restaurante para una mejor organiz
 
 ## Objetivos de aprendizaje
 
-El objetivo principal es el desarrollo de una aplicación para la comunidad y poder dar un mejor servicio en la gestión de platos y mesas del restaurante. 
+El objetivo principal es el desarrollo de una aplicación para la comunidad y poder dar un mejor servicio en la gestión de platos y mesas un o varios restaurantes.
+
+## Definición del producto
+
+Un conjunto de herramientas que sirven para la organización de un restaurante, cabe recalcar que el programa es para la gestión de platos y mesas de un restaurante.
+
+## Diagramas
 
 
 

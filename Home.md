@@ -6,7 +6,7 @@
 - [Descripción](#resumen-del-proyecto)
 - [Consideraciones Generales](#consideraciones-generales)
 - [Definición del producto](#definición-del-producto)
-
+- [Diagramas](#Diagramas)
 ---
 
 ## Preámbulo
@@ -40,5 +40,23 @@ Un conjunto de herramientas que sirven para la organización de un restaurante, 
 
 ## Diagramas
 
+- Caso de uso Actor
+
+![Caso de uso Actor](https://github.com/AndySanchezA/AppRestaurante/blob/main/Diagramas/Caso%20de%20Uso/Actor/PorActor1.PNG)
+- Caso de uso Escenario
+
+![Caso de uso Escenario](https://github.com/AndySanchezA/AppRestaurante/blob/main/Diagramas/Caso%20de%20Uso/Escenario/Escenario.PNG)
+- Diagrama de actividad
+
+![Diagrama de actividad](https://github.com/AndySanchezA/AppRestaurante/blob/main/Diagramas/Diagrama%20de%20Actividad/DiagramaActividad.PNG)
+- Diagrama de secuencia
+
+![Diagrama de secuencia](https://github.com/AndySanchezA/AppRestaurante/blob/main/Diagramas/Diagrama%20de%20Secuencia/DiagramaSecuencia.PNG)
+- Diagrama de clase
+
+![Diagrama de clase](https://github.com/AndySanchezA/AppRestaurante/blob/main/Diagramas/Diagrama%20de%20Clase/DiagramaClase.PNG)
+- Diagrama de la base de datos
+
+![Diagrama de la base de datos](https://github.com/AndySanchezA/AppRestaurante/blob/main/PruebasAccesibilidad/Dise%C3%B1oBBDD.PNG)
 
 
